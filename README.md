@@ -1,6 +1,6 @@
 # 🏗 Remote Access Trojan (RAT) Analysis Lab Guide
 
-**Author:** Ayoub Faddil
+**Author:** Ayoub Faddil and oussama bekich
 **Purpose:** Educational practice on understanding RAT behavior in a controlled, offline lab environment.
 
 ---
